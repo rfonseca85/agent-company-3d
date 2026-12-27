@@ -1,0 +1,38 @@
+{
+  "name": "agent-company-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 3D office where Claude Code and Codex show up as employees. Runs on your computer.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "agent-company-3d": "server/cli.mjs"
+  },
+  "files": [
+    "server",
+    "skills",
+    "web/dist",
+    "web/src/teams.js",
+    "web/src/markers.js",
+    "web/src/dates.js",
+    "web/src/limits.js",
+    "web/src/places.js",
+    "web/src/engine.js",
+    "web/src/professions.js"
+  ],
+  "scripts": {
+    "start": "node server/cli.mjs",
+    "setup": "node server/cli.mjs install",
+    "undo-setup": "node server/cli.mjs uninstall",
+    "build": "node web/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/outfit": "^6.0.0",
+    "esbuild": "^0.28.0",
+    "three": "^0.180.0"
+  }
+}
